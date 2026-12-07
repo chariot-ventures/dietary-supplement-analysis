@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "fastify": "^5.12.8",
-    "lru-cache": "^11.5.3",
+    "lru-cache": "^11.5.4",
     "zod": "^4.6.5"
   },
   "devDependencies": {
