@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.3 (2026-12-08)
+
+Automatic release (weekly release train):
+
+- build(deps): bump lru-cache (#16)
+
 ## 0.15.2 (2026-11-09)
 
 Automatic release (weekly release train):
